@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Livros Técnicos</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div id="topo">
+    <div class="titulo-principal">Catálogo de Livros Técnicos</div>
+    <div class="menu">
+      <a href="/">Início</a>
+      <a href="/sobre">Sobre o Projeto</a>
+      <a href="/api/livros">API JSON</a>
+    </div>
+  </div>
+
+  <div id="conteudo">
+    <div class="painel-cadastro">
+      <div class="subtitulo">Sugerir Novo Livro</div>
+      <div id="form-livro">
+        <div class="campo">
+          <span>Título do Livro:</span>
+          <input type="text" id="input-titulo" placeholder="Ex.: Estruturas de Dados">
+        </div>
+
+        <div class="campo">
+          <span>Autor:</span>
+          <input type="text" id="input-autor" placeholder="Ex.: Cormen">
+        </div>
+
+        <div class="campo">
+          <span>E-mail de contato:</span>
+          <input type="text" id="input-contato" placeholder="aluno@instituicao.edu.br">
+        </div>
+
+        <div class="btn-acao" id="btn-adicionar">Adicionar ao Catálogo</div>
+      </div>
+    </div>
+
+    <div class="secao-lista">
+      <div class="subtitulo">Acervo Disponível</div>
+      <div id="lista-livros" class="grid-livros"></div>
+    </div>
+  </div>
+</body>
+</html>

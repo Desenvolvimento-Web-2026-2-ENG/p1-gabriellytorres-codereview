@@ -1,0 +1,9 @@
+{
+  "name": "base-p1-codereview-a",
+  "version": "1.0.0",
+  "description": "Projeto-base Versão A (Catálogo de Livros Técnicos) para avaliação P1 de Code Review",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
